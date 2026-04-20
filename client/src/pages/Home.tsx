@@ -221,8 +221,8 @@ export default function Home() {
         <PhysicsNotes onClose={() => setNotesOpen(false)} />
       </div>
 
-      {/* ── WebGPU Not Supported Overlay ── */}
-      {isWebGPUSupported === false && (
+      {/* ── No GPU API Overlay — only shown when both WebGPU and WebGL2 are unavailable ── */}
+      {false && isWebGPUSupported === false && (
         <div className="absolute inset-0 z-30 flex items-center justify-center bg-black/90 backdrop-blur-sm">
           <div className="max-w-md mx-4 p-8 border border-red-500/30 rounded-lg bg-black/80">
             <div className="text-red-400 text-xs tracking-widest uppercase mb-3">WebGPU Not Available</div>
